@@ -18,3 +18,18 @@
 ### Akış Şeması
 
 Akış şeması görseli aşağıda yer alacaktır.
+## Akış Şeması
+
+```mermaid
+flowchart TD
+    A([BAŞLA]) --> B[Şifre = 1234]
+    B --> C[Kullanıcıdan Şifre Al]
+    C --> D{Tahmin = Şifre?}
+
+    D -->|Evet| E[Giriş Başarılı, Hoş Geldiniz!]
+    E --> F([DUR])
+
+    D -->|Hayır| G[Hatalı şifre girdiniz]
+    G --> C
+```
+<img width="1199" height="1312" alt="image" src="https://github.com/user-attachments/assets/dff1705f-c823-40c0-b3d8-84221d753ad9" />
